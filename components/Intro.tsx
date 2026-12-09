@@ -19,8 +19,8 @@ export function Intro() {
         </div>
         <p>
           currently studying Computational Math at University of Waterloo.
-          <br />I am interested in Neural Networks, and writing code. I enjoy
-          listening to{" "}
+          <br />I am interested in Neural Networks, and writing code. <br /> I
+          enjoy listening to{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-tr from-blue-500 via-sky-400 to-pink-400 font-semibold">
             <a
               href="https://y.qq.com/n/ryqq/profile/like/song"
@@ -40,8 +40,7 @@ export function Intro() {
               video games
             </a>
           </span>
-          ,<br />
-          and riding motorcycle in my spare time.
+          , and riding motorcycle in my spare time.
         </p>
         <h1>
           <a
